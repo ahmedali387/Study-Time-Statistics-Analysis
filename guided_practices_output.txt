@@ -1,0 +1,45 @@
+2.1 Weighted score
+Original: 10.5
+Third feature changed to 3: 6.5
+
+2.2 Matrix product
+AB:
+ [[ 8 11]
+ [ 6 15]]
+BA:
+ [[ 4 11]
+ [ 2 19]]
+
+2.3 Conditional probability
+P(mobile and failed) = 0.1
+P(failed given mobile) = 0.4
+After 12 additional mobile successes = 0.25
+
+2.4 Sampling and inference
+Measured-sample mean (ms): 120.0
+After adding 300 ms: 150.0
+Interpretation: noon-only sample does not establish all-day latency.
+
+2.5 Spread by hand
+Mean: 6.0
+Population variance: 9.0
+Sample variance: 12.0
+Population standard deviation: 3.0
+After adding 10: mean = 16.0 population variance = 9.0
+
+2.6 Nonlinear association
+Correlation for y=x^2: 0.0
+Correlation for y=3x: 1.0
+
+2.7 Approximate derivative
+Finite difference h=0.01: 12.060099999999707
+Exact derivative at 2: 12
+Finite difference h=0.1: 12.61000000000001
+
+2.8 Track loss across updates
+After update 1 w = 4.0 loss = 16.0
+After update 2 w = 2.0 loss = 4.0
+After update 3 w = 1.0 loss = 1.0
+Rate 1.0, update 1 w = -8.0 loss = 64.0
+Rate 1.0, update 2 w = 8.0 loss = 64.0
+Rate 1.0, update 3 w = -8.0 loss = 64.0

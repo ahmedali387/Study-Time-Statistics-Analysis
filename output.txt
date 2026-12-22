@@ -1,0 +1,83 @@
+STUDY-TIME DATA
+Study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks: [42, 48, 55, 62, 68, 74, 81, 88]
+
+DESCRIPTIVE STATISTICS
+Mean: 2.8125
+Median: 2.75
+Population variance: 1.55859375
+Sample variance: 1.78125
+Population standard deviation: 1.248436522214886
+Sample standard deviation: 1.334634781503914
+
+DOT PRODUCT
+Vectors: [2.0, 3.0] [4.0, 5.0]
+Dot product: 23.0
+Dot product of study hours and quiz marks: 1606.0
+
+PAIRED DATA RELATIONSHIP
+Population covariance: 18.640625
+Pearson correlation: 0.9949972141058697
+
+OUTLIER EXPERIMENT
+Original mean and median: 2.8125 2.75
+With-outlier data: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 25.0]
+Outlier mean: 5.3125
+Outlier median: 2.75
+Original population variance: 1.55859375
+Outlier population variance: 56.24609375
+
+CONSTANT VECTOR EXPERIMENT
+Constant data: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+Mean: 5.0
+Population variance: 0.0
+Population standard deviation: 0.0
+Correlation with a constant vector is undefined (zero standard deviation).
+Learning rate 0.01: final weight=1.985092, final recorded loss=0.00126164
+Learning rate 0.1: final weight=2.000000, final recorded loss=0.00000000
+Saved loss_plot.png
+2.1 Weighted score
+Original: 10.5
+Third feature changed to 3: 6.5
+
+2.2 Matrix product
+AB:
+ [[ 8 11]
+ [ 6 15]]
+BA:
+ [[ 4 11]
+ [ 2 19]]
+
+2.3 Conditional probability
+P(mobile and failed) = 0.1
+P(failed given mobile) = 0.4
+After 12 additional mobile successes = 0.25
+
+2.4 Sampling and inference
+Measured-sample mean (ms): 120.0
+After adding 300 ms: 150.0
+Interpretation: noon-only sample does not establish all-day latency.
+
+2.5 Spread by hand
+Mean: 6.0
+Population variance: 9.0
+Sample variance: 12.0
+Population standard deviation: 3.0
+After adding 10: mean = 16.0 population variance = 9.0
+
+2.6 Nonlinear association
+Correlation for y=x^2: 0.0
+Correlation for y=3x: 1.0
+
+2.7 Approximate derivative
+Finite difference h=0.01: 12.060099999999707
+Exact derivative at 2: 12
+Finite difference h=0.1: 12.61000000000001
+
+2.8 Track loss across updates
+After update 1 w = 4.0 loss = 16.0
+After update 2 w = 2.0 loss = 4.0
+After update 3 w = 1.0 loss = 1.0
+Rate 1.0, update 1 w = -8.0 loss = 64.0
+Rate 1.0, update 2 w = 8.0 loss = 64.0
+Rate 1.0, update 3 w = -8.0 loss = 64.0
